@@ -9,6 +9,8 @@ With BiomesKit as a dependency, you too can make your own biomes mod with minima
 
 BiomesKit works by adding tags in the BiomeDef through a modExtension. For example from [CosmicOdeum](https://github.com/CosmicOdeum) on how he did it on the tropical island for Biomes! once:
 
+```xml
+<modExtensions>
 <li Class="RegrowthCore.BiomesKitControl">
       <randomizeHilliness>True</randomizeHilliness>
       <usePerlin>True</usePerlin>
@@ -20,3 +22,5 @@ BiomesKit works by adding tags in the BiomeDef through a modExtension. For examp
       <materialPath>World/MapGraphics/TropicalIsland</materialPath>
       <materialLayer>3509</materialLayer>
 </li>
+</modExtensions>
+```
