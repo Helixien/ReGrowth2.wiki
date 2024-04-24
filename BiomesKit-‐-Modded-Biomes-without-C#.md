@@ -24,3 +24,7 @@ BiomesKit works by adding tags in the BiomeDef through a modExtension. For examp
 	</li>
 </modExtensions>
 ```
+
+# Legacy Support
+
+Any Biome using the old `"BiomesKit.BiomesKitControls"` modExtensions class will continue to work without any change needed. We will automatically replace your old class with our new one. The same applies to any old patch for the World Map Beautification Project, which was integrated into ReGrowth: Core as well.
