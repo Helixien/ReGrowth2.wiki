@@ -11,16 +11,16 @@ BiomesKit works by adding tags in the BiomeDef through a modExtension. For examp
 
 ```xml
 <modExtensions>
-<li Class="RegrowthCore.BiomesKitControl">
-      <randomizeHilliness>True</randomizeHilliness>
-      <usePerlin>True</usePerlin>
-      <perlinCulling>0.5</perlinCulling>
-      <allowOnWater>True</allowOnWater>
-      <minTemperature>15</minTemperature>
-      <minRainfall>600</minRainfall>
-      <frequency>5</frequency>
-      <materialPath>World/MapGraphics/TropicalIsland</materialPath>
-      <materialLayer>3509</materialLayer>
-</li>
+	<li Class="RegrowthCore.BiomesKitControl">
+		<randomizeHilliness>True</randomizeHilliness>
+		<usePerlin>True</usePerlin>
+		<perlinCulling>0.5</perlinCulling>
+		<allowOnWater>True</allowOnWater>
+		<minTemperature>15</minTemperature>
+		<minRainfall>600</minRainfall>
+		<frequency>5</frequency>
+		<materialPath>World/MapGraphics/TropicalIsland</materialPath>
+		<materialLayer>3509</materialLayer>
+	</li>
 </modExtensions>
 ```
