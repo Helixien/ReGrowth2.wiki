@@ -1,4 +1,4 @@
 # [Home](https://github.com/Helixien/ReGrowth-Core/wiki)
 
 # BiomesKit
-* [QuestNode_GetFaction](https://github.com/Vanilla-Expanded/VanillaExpandedFramework/wiki/QuestNode_GetFaction)
+* [BiomesKit ‐ Modded Biomes without C#](https://github.com/Helixien/ReGrowth-Core/wiki/BiomesKit-%E2%80%90-Modded-Biomes-without-C%23)
